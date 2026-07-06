@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  min-width: 280px;
+  max-width: 420px;
+  background: #1c1b22;
+  color: #fbfbfe;
+  font: 14px/1.4 system-ui, -apple-system, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  padding: 12px 14px;
+  font-size: 15px;
+  border-bottom: 1px solid #38373f;
+}
+
+.empty {
+  padding: 18px 14px;
+  color: #9f9fad;
+  text-align: center;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #2b2a33;
+}
+
+.meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.kind {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #38373f;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.quality {
+  margin-left: 6px;
+  font-size: 12px;
+  color: #b8b8c8;
+}
+
+.url {
+  margin-top: 3px;
+  font-size: 11px;
+  color: #77767e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+button.dl {
+  flex-shrink: 0;
+  padding: 9px 14px;
+  border: none;
+  border-radius: 18px;
+  background: #0b57d0;
+  color: #fff;
+  font: 600 13px system-ui, sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button.dl:disabled {
+  background: #38373f;
+  color: #9f9fad;
+  cursor: default;
+}

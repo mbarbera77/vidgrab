@@ -1,0 +1,45 @@
+{
+  "manifest_version": 2,
+  "name": "VidGrab",
+  "version": "1.0.0",
+  "description": "Download any video from any site. Automatically picks the highest quality and shows the video duration on the download button.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vidgrab@mbarbera77.github.io",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  },
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "permissions": [
+    "webRequest",
+    "downloads",
+    "tabs",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_action": {
+    "default_title": "VidGrab — videos on this page",
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon.svg"
+  }
+}

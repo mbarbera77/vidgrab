@@ -1,0 +1,28 @@
+.vidgrab-btn {
+  position: absolute;
+  z-index: 2147483647;
+  display: none;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 20px;
+  background: rgba(20, 20, 25, 0.85);
+  color: #fff;
+  font: 600 14px/1.2 system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.2px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.vidgrab-btn:active {
+  transform: scale(0.96);
+}
+
+.vidgrab-btn.vidgrab-busy {
+  background: rgba(11, 87, 208, 0.9);
+}
+
+.vidgrab-btn.vidgrab-error {
+  background: rgba(180, 35, 35, 0.9);
+}
